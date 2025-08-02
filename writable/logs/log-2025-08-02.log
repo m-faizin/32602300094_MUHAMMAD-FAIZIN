@@ -1,0 +1,93 @@
+CRITICAL - 2025-08-02 15:34:11 --> ErrorException: Undefined variable $mahasiswa
+[Method: GET, Route: crud]
+in APPPATH\Views\crud\view.php on line 3.
+ 1 APPPATH\Views\crud\view.php(3): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $mahasiswa', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\view.php', 3)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('crud/view', [], true)
+ 5 APPPATH\Controllers\Crud.php(15): view('crud/view')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-02 15:58:02 --> ErrorException: Undefined variable $edit
+[Method: GET, Route: crud/edit/123]
+in APPPATH\Views\crud\edit.php on line 13.
+ 1 APPPATH\Views\crud\edit.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $edit', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\edit.php', 13)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('crud/edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(33): view('crud/edit')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('123')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-02 16:00:34 --> ErrorException: Undefined variable $edit
+[Method: GET, Route: crud/edit/123]
+in APPPATH\Views\crud\edit.php on line 13.
+ 1 APPPATH\Views\crud\edit.php(13): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $edit', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\edit.php', 13)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('crud/edit', [], true)
+ 5 APPPATH\Controllers\Crud.php(33): view('crud/edit')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->edit('123')
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-02 16:34:24 --> ErrorException: Undefined array key "univ"
+[Method: GET, Route: crud]
+in APPPATH\Views\crud\view.php on line 31.
+ 1 APPPATH\Views\crud\view.php(31): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "univ"', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\view.php', 31)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Views\\crud\\view.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('crud/view', [], true)
+ 5 APPPATH\Controllers\Crud.php(17): view('crud/view', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-02 17:36:36 --> ErrorException: Undefined array key "univ"
+[Method: POST, Route: crud/tambah]
+in APPPATH\Controllers\Crud.php on line 25.
+ 1 APPPATH\Controllers\Crud.php(25): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "univ"', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Controllers\\Crud.php', 25)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->tambah()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-02 17:40:32 --> ErrorException: Undefined array key "newNama"
+[Method: POST, Route: crud/editan]
+in APPPATH\Controllers\Crud.php on line 53.
+ 1 APPPATH\Controllers\Crud.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "newNama"', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Controllers\\Crud.php', 53)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->editan()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-02 17:41:37 --> ErrorException: Undefined array key "newNama"
+[Method: POST, Route: crud/editan]
+in APPPATH\Controllers\Crud.php on line 53.
+ 1 APPPATH\Controllers\Crud.php(53): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined array key "newNama"', 'C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\app\\Controllers\\Crud.php', 53)
+ 2 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Crud->editan()
+ 3 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Crud))
+ 4 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')

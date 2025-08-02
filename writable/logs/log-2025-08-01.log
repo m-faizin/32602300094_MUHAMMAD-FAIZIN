@@ -1,0 +1,168 @@
+CRITICAL - 2025-08-01 22:02:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(12): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:02:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(12): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:03:36 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(12): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:06:37 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:06:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:06:38 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:08:14 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:15:12 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:15:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:16:55 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:16:58 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
+CRITICAL - 2025-08-01 22:20:21 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "layout/32602300085_faizin.php"
+[Method: GET, Route: layout]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('layout/32602300085_faizin.php')
+ 2 SYSTEMPATH\View\View.php(242): CodeIgniter\View\View->render('layout/32602300085_faizin', [], true)
+ 3 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('faizin_32602300094', [], true)
+ 4 APPPATH\Controllers\Profil.php(11): view('faizin_32602300094')
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Profil->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Profil))
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\Users\\user\\OneDrive\\Desktop\\prakwebpro\\public\\index.php')
